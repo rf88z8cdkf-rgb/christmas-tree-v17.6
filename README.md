@@ -2,9 +2,8 @@
 
 单文件 3D 粒子圣诞树页面（Canvas 2D 渲染，无外部依赖）。
 
+- 线上访问：https://rf88z8cdkf-rgb.github.io/
 - 源码：`index.html`（双击即可在本地打开）
-- 线上访问：[https://rf88z8cdkf-rgb.github.io/christmas-tree-v17.6/](https://rf88z8cdkf-rgb.github.io/christmas-tree-v17.6/)
-- 备选直达：[jsDelivr](https://cdn.jsdelivr.net/gh/rf88z8cdkf-rgb/christmas-tree-v17.6@main/index.html)
 
 ## 特性
 
@@ -15,6 +14,9 @@
 - 鼠标/手指拖动旋转整棵树，带惯性
 - 距离今年圣诞节的实时倒计时
 
-## 部署
+## 部署说明
 
-仓库已包含 `.github/workflows/pages.yml`，推送到 `main` 分支后自动构建并发布到 GitHub Pages。
+页面实际发布在用户站点仓库 `rf88z8cdkf-rgb.github.io` 的根目录（GitHub Pages 会自动构建用户站点）。
+
+本仓库保留为源码副本；若需要本仓库也有独立的 Pages 地址（`/christmas-tree-v17.6/`），
+在仓库 Settings → Pages 中把 Source 设为 `main` 分支根目录即可。
